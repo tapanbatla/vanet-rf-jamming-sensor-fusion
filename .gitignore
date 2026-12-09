@@ -1,0 +1,24 @@
+# Large raw logs (>100 MB GitHub limit) & video demos
+data/**/trajectories-*.csv
+data/**/trajectories-*.txt
+*.mp4
+*.avi
+*.mov
+
+# Local academic reports & scratch notes
+*.docx
+*.pdf
+*.pptx
+
+# R & RStudio session artifacts
+.Rhistory
+.RData
+.Ruserdata
+.Rproj.user/
+*.Rproj
+
+# OS & editor files
+.DS_Store
+Thumbs.db
+desktop.ini
+*.log
